@@ -1,0 +1,47 @@
+Full Name
+
+Classification: Direct PII
+
+Action: Drop
+
+Reason: Directly identifies individuals; not needed for research.
+
+Email
+
+Classification: Direct PII
+
+Action: Drop
+
+Reason: Unique identifier, high misuse risk.
+
+Date of Birth
+
+Classification: Direct PII
+
+Action: Mask / Generalize
+
+Reason: Convert to age group (e.g., 20–29) to preserve demographic utility.
+
+Zip Code
+
+Classification: Indirect PII
+
+Action: Mask / Generalize
+
+Reason: Share only partial digits or broader region to reduce re‑identification risk.
+
+Job Title
+
+Classification: Indirect PII
+
+Action: Pseudonymize
+
+Reason: Generalize into categories (e.g., “Healthcare worker”) to retain occupational insights.
+
+Diagnosis Notes
+
+Classification: Indirect PII
+
+Action: Retain with caution
+
+Reason: Medically relevant, but scrub embedded identifiers before sharing.
